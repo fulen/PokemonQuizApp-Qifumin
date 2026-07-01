@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		795EC76E2FF3E4E80071F984 /* DetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795EC76D2FF3E4E80071F984 /* DetailViewModel.swift */; };
+		795EC7702FF3E5B10071F984 /* PokemonServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795EC76F2FF3E5B10071F984 /* PokemonServiceProtocol.swift */; };
+		795EC7722FF3EA380071F984 /* MockPokemonService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795EC7712FF3EA380071F984 /* MockPokemonService.swift */; };
+		795EC7742FF3EAAD0071F984 /* PokemonServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 795EC7732FF3EAAD0071F984 /* PokemonServiceTests.swift */; };
+		7981C4862FED528B00461E40 /* PokemonQuizAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4852FED528B00461E40 /* PokemonQuizAppApp.swift */; };
+		7981C48A2FED528D00461E40 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7981C4892FED528D00461E40 /* Assets.xcassets */; };
+		7981C48D2FED528D00461E40 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7981C48C2FED528D00461E40 /* Preview Assets.xcassets */; };
+		7981C4972FED528E00461E40 /* PokemonQuizAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4962FED528E00461E40 /* PokemonQuizAppTests.swift */; };
+		7981C4A12FED528E00461E40 /* PokemonQuizAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4A02FED528E00461E40 /* PokemonQuizAppUITests.swift */; };
+		7981C4A32FED528E00461E40 /* PokemonQuizAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4A22FED528E00461E40 /* PokemonQuizAppUITestsLaunchTests.swift */; };
+		7981C4B42FED52F500461E40 /* PokemonService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4B32FED52F500461E40 /* PokemonService.swift */; };
+		7981C5062FED5A8300461E40 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4FE2FED5A8300461E40 /* SearchView.swift */; };
+		7981C5072FED5A8300461E40 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4FF2FED5A8300461E40 /* SearchViewModel.swift */; };
+		7981C5082FED5A8300461E40 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C5002FED5A8300461E40 /* DetailView.swift */; };
+		7981C5092FED5A8300461E40 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C5012FED5A8300461E40 /* WelcomeView.swift */; };
+		7981C5132FEE9DFB00461E40 /* PokemonModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7981C4B02FED52CE00461E40 /* PokemonModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7981C4932FED528E00461E40 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7981C47A2FED528B00461E40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7981C4812FED528B00461E40;
+			remoteInfo = PokemonQuizApp;
+		};
+		7981C49D2FED528E00461E40 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7981C47A2FED528B00461E40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7981C4812FED528B00461E40;
+			remoteInfo = PokemonQuizApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		795EC76D2FF3E4E80071F984 /* DetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewModel.swift; sourceTree = "<group>"; };
+		795EC76F2FF3E5B10071F984 /* PokemonServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonServiceProtocol.swift; sourceTree = "<group>"; };
+		795EC7712FF3EA380071F984 /* MockPokemonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPokemonService.swift; sourceTree = "<group>"; };
+		795EC7732FF3EAAD0071F984 /* PokemonServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonServiceTests.swift; sourceTree = "<group>"; };
+		7981C4822FED528B00461E40 /* PokemonQuizApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokemonQuizApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7981C4852FED528B00461E40 /* PokemonQuizAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonQuizAppApp.swift; sourceTree = "<group>"; };
+		7981C4892FED528D00461E40 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7981C48C2FED528D00461E40 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		7981C4922FED528E00461E40 /* PokemonQuizAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokemonQuizAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7981C4962FED528E00461E40 /* PokemonQuizAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonQuizAppTests.swift; sourceTree = "<group>"; };
+		7981C49C2FED528E00461E40 /* PokemonQuizAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokemonQuizAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7981C4A02FED528E00461E40 /* PokemonQuizAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonQuizAppUITests.swift; sourceTree = "<group>"; };
+		7981C4A22FED528E00461E40 /* PokemonQuizAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonQuizAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		7981C4B02FED52CE00461E40 /* PokemonModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonModels.swift; sourceTree = "<group>"; };
+		7981C4B32FED52F500461E40 /* PokemonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonService.swift; sourceTree = "<group>"; };
+		7981C4FE2FED5A8300461E40 /* SearchView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		7981C4FF2FED5A8300461E40 /* SearchViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		7981C5002FED5A8300461E40 /* DetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		7981C5012FED5A8300461E40 /* WelcomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7981C47F2FED528B00461E40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7981C48F2FED528E00461E40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7981C4992FED528E00461E40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7981C4792FED528B00461E40 = {
+			isa = PBXGroup;
+			children = (
+				7981C4842FED528B00461E40 /* PokemonQuizApp */,
+				7981C4952FED528E00461E40 /* PokemonQuizAppTests */,
+				7981C49F2FED528E00461E40 /* PokemonQuizAppUITests */,
+				7981C4832FED528B00461E40 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7981C4832FED528B00461E40 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4822FED528B00461E40 /* PokemonQuizApp.app */,
+				7981C4922FED528E00461E40 /* PokemonQuizAppTests.xctest */,
+				7981C49C2FED528E00461E40 /* PokemonQuizAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7981C4842FED528B00461E40 /* PokemonQuizApp */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4852FED528B00461E40 /* PokemonQuizAppApp.swift */,
+				7981C50D2FEE9B4F00461E40 /* ViewModel */,
+				7981C4B52FED530700461E40 /* Views */,
+				7981C4B22FED52DD00461E40 /* Services */,
+				7981C4AF2FED529300461E40 /* Models */,
+				7981C4892FED528D00461E40 /* Assets.xcassets */,
+				7981C48B2FED528D00461E40 /* Preview Content */,
+			);
+			path = PokemonQuizApp;
+			sourceTree = "<group>";
+		};
+		7981C48B2FED528D00461E40 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				7981C48C2FED528D00461E40 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		7981C4952FED528E00461E40 /* PokemonQuizAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4962FED528E00461E40 /* PokemonQuizAppTests.swift */,
+				795EC7712FF3EA380071F984 /* MockPokemonService.swift */,
+				795EC7732FF3EAAD0071F984 /* PokemonServiceTests.swift */,
+			);
+			path = PokemonQuizAppTests;
+			sourceTree = "<group>";
+		};
+		7981C49F2FED528E00461E40 /* PokemonQuizAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4A02FED528E00461E40 /* PokemonQuizAppUITests.swift */,
+				7981C4A22FED528E00461E40 /* PokemonQuizAppUITestsLaunchTests.swift */,
+			);
+			path = PokemonQuizAppUITests;
+			sourceTree = "<group>";
+		};
+		7981C4AF2FED529300461E40 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4B02FED52CE00461E40 /* PokemonModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7981C4B22FED52DD00461E40 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4B32FED52F500461E40 /* PokemonService.swift */,
+				795EC76F2FF3E5B10071F984 /* PokemonServiceProtocol.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7981C4B52FED530700461E40 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7981C5002FED5A8300461E40 /* DetailView.swift */,
+				7981C4FE2FED5A8300461E40 /* SearchView.swift */,
+				7981C5012FED5A8300461E40 /* WelcomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7981C50D2FEE9B4F00461E40 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				7981C4FF2FED5A8300461E40 /* SearchViewModel.swift */,
+				795EC76D2FF3E4E80071F984 /* DetailViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7981C4812FED528B00461E40 /* PokemonQuizApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7981C4A62FED528E00461E40 /* Build configuration list for PBXNativeTarget "PokemonQuizApp" */;
+			buildPhases = (
+				7981C47E2FED528B00461E40 /* Sources */,
+				7981C47F2FED528B00461E40 /* Frameworks */,
+				7981C4802FED528B00461E40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PokemonQuizApp;
+			productName = PokemonQuizApp;
+			productReference = 7981C4822FED528B00461E40 /* PokemonQuizApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7981C4912FED528E00461E40 /* PokemonQuizAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7981C4A92FED528E00461E40 /* Build configuration list for PBXNativeTarget "PokemonQuizAppTests" */;
+			buildPhases = (
+				7981C48E2FED528E00461E40 /* Sources */,
+				7981C48F2FED528E00461E40 /* Frameworks */,
+				7981C4902FED528E00461E40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7981C4942FED528E00461E40 /* PBXTargetDependency */,
+			);
+			name = PokemonQuizAppTests;
+			productName = PokemonQuizAppTests;
+			productReference = 7981C4922FED528E00461E40 /* PokemonQuizAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7981C49B2FED528E00461E40 /* PokemonQuizAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7981C4AC2FED528E00461E40 /* Build configuration list for PBXNativeTarget "PokemonQuizAppUITests" */;
+			buildPhases = (
+				7981C4982FED528E00461E40 /* Sources */,
+				7981C4992FED528E00461E40 /* Frameworks */,
+				7981C49A2FED528E00461E40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7981C49E2FED528E00461E40 /* PBXTargetDependency */,
+			);
+			name = PokemonQuizAppUITests;
+			productName = PokemonQuizAppUITests;
+			productReference = 7981C49C2FED528E00461E40 /* PokemonQuizAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7981C47A2FED528B00461E40 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					7981C4812FED528B00461E40 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					7981C4912FED528E00461E40 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 7981C4812FED528B00461E40;
+					};
+					7981C49B2FED528E00461E40 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 7981C4812FED528B00461E40;
+					};
+				};
+			};
+			buildConfigurationList = 7981C47D2FED528B00461E40 /* Build configuration list for PBXProject "PokemonQuizApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7981C4792FED528B00461E40;
+			productRefGroup = 7981C4832FED528B00461E40 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7981C4812FED528B00461E40 /* PokemonQuizApp */,
+				7981C4912FED528E00461E40 /* PokemonQuizAppTests */,
+				7981C49B2FED528E00461E40 /* PokemonQuizAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7981C4802FED528B00461E40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7981C48D2FED528D00461E40 /* Preview Assets.xcassets in Resources */,
+				7981C48A2FED528D00461E40 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7981C4902FED528E00461E40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7981C49A2FED528E00461E40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7981C47E2FED528B00461E40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7981C4B42FED52F500461E40 /* PokemonService.swift in Sources */,
+				7981C5082FED5A8300461E40 /* DetailView.swift in Sources */,
+				7981C5062FED5A8300461E40 /* SearchView.swift in Sources */,
+				795EC7702FF3E5B10071F984 /* PokemonServiceProtocol.swift in Sources */,
+				7981C5092FED5A8300461E40 /* WelcomeView.swift in Sources */,
+				7981C4862FED528B00461E40 /* PokemonQuizAppApp.swift in Sources */,
+				7981C5132FEE9DFB00461E40 /* PokemonModels.swift in Sources */,
+				7981C5072FED5A8300461E40 /* SearchViewModel.swift in Sources */,
+				795EC76E2FF3E4E80071F984 /* DetailViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7981C48E2FED528E00461E40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7981C4972FED528E00461E40 /* PokemonQuizAppTests.swift in Sources */,
+				795EC7742FF3EAAD0071F984 /* PokemonServiceTests.swift in Sources */,
+				795EC7722FF3EA380071F984 /* MockPokemonService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7981C4982FED528E00461E40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7981C4A12FED528E00461E40 /* PokemonQuizAppUITests.swift in Sources */,
+				7981C4A32FED528E00461E40 /* PokemonQuizAppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7981C4942FED528E00461E40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7981C4812FED528B00461E40 /* PokemonQuizApp */;
+			targetProxy = 7981C4932FED528E00461E40 /* PBXContainerItemProxy */;
+		};
+		7981C49E2FED528E00461E40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7981C4812FED528B00461E40 /* PokemonQuizApp */;
+			targetProxy = 7981C49D2FED528E00461E40 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7981C4A42FED528E00461E40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7981C4A52FED528E00461E40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7981C4A72FED528E00461E40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PokemonQuizApp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = qifumin.PokemonQuizApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7981C4A82FED528E00461E40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PokemonQuizApp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = qifumin.PokemonQuizApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7981C4AA2FED528E00461E40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = qifumin.PokemonQuizAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokemonQuizApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PokemonQuizApp";
+			};
+			name = Debug;
+		};
+		7981C4AB2FED528E00461E40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = qifumin.PokemonQuizAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokemonQuizApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PokemonQuizApp";
+			};
+			name = Release;
+		};
+		7981C4AD2FED528E00461E40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = qifumin.PokemonQuizAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PokemonQuizApp;
+			};
+			name = Debug;
+		};
+		7981C4AE2FED528E00461E40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = qifumin.PokemonQuizAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PokemonQuizApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7981C47D2FED528B00461E40 /* Build configuration list for PBXProject "PokemonQuizApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7981C4A42FED528E00461E40 /* Debug */,
+				7981C4A52FED528E00461E40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7981C4A62FED528E00461E40 /* Build configuration list for PBXNativeTarget "PokemonQuizApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7981C4A72FED528E00461E40 /* Debug */,
+				7981C4A82FED528E00461E40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7981C4A92FED528E00461E40 /* Build configuration list for PBXNativeTarget "PokemonQuizAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7981C4AA2FED528E00461E40 /* Debug */,
+				7981C4AB2FED528E00461E40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7981C4AC2FED528E00461E40 /* Build configuration list for PBXNativeTarget "PokemonQuizAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7981C4AD2FED528E00461E40 /* Debug */,
+				7981C4AE2FED528E00461E40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7981C47A2FED528B00461E40 /* Project object */;
+}
